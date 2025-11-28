@@ -1,0 +1,49 @@
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  height: 100vh;
+  background: #f4f7fb;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.dashboard-container h2 {
+  font-size: 28px;
+  color: #1e3a8a;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.dashboard-container button {
+  width: 220px;
+  padding: 12px 0;
+
+  background: linear-gradient(180deg, #2563eb, #1e40af);
+  color: #fff;
+
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  transition: 0.15s ease;
+}
+
+.dashboard-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.25);
+}
+
+.dashboard-container button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Add spacing between buttons */
+.dashboard-container button:not(:last-child) {
+  margin-bottom: 20px;
+}
